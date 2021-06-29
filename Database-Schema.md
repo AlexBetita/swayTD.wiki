@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/77173456/123767100-17192400-d87c-11eb-9b60-18a805672c0e.png)
+![image](https://user-images.githubusercontent.com/77173456/123768625-58f69a00-d87d-11eb-8869-e88a02b76c0a.png)
 
 ### users
 |column name    | data type          | constraints  |
@@ -28,6 +28,7 @@
 | id    | int | primary key, auto increment|
 |name| varchar| not null|
 |paths| bigint| not null|
+|map_size| varchar| not null|
 |user_id| int | not null, FK(references: > users.id)|
 |createdAt| datetime| now(), not null|
 |updatedAt| datetime| now(), not null|
