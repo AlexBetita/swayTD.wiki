@@ -31,3 +31,14 @@ Logged in
 3. Players can start the game and it'll lead them to the game start page.
 4. Players can click on map and itll bring them to the maps page.
 
+### Maps page
+![image](https://user-images.githubusercontent.com/77173456/123771642-15515f80-d880-11eb-9cbb-5ccde5abc657.png)
+
+1. Main component contains an arrow button to go back to profile page.
+2. Players can see their created maps as a list.
+3. Players can start game on the chosen map.
+4. Players can delete the map.
+5. Players can create a new map.
+6. Right component contains map created by other players.
+7. Players can choose to start game on map created by other players.
+8. Players can search for a map or a player and show maps based on search results. 
