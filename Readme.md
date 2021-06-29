@@ -13,8 +13,8 @@ Rules of tower placement:
   * Towers cant block a path for start and end.
 
 Rules of start and end placement:
-  * They can only be placed before the start of a game.
-  * They cant be adjusted at all when the game starts.
+  * They can only be placed before the start of the first wave.
+  * They cant be adjusted at all once the first wave starts.
   * Start and end must always be reachable.
 
 Rules of tile placement:
