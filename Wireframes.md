@@ -8,3 +8,12 @@
 5. The red arrow pointing right is the wave start button.
 6. The 3 different squares are the tiles the players can choose to create a path with.
 7. The yellow and red circle are the buttons to allow the player to place starting and end position for the mobs.
+
+
+### Map editor
+![image](https://user-images.githubusercontent.com/77173456/123767661-7ecf6f00-d87c-11eb-87e2-71124b6fdfe3.png)
+
+1. The board contains placed tiles by the player.
+2. Bottom component contains details of player.
+3. The boxes are peaceable tiles on the map.
+4. Players can save or delete this map.
