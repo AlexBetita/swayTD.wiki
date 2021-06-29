@@ -6,10 +6,19 @@ SwayTD is a single player tower defense game, with the goal to survive waves of 
 
 The player can then purchase towers and place them on map to defend against waves of mobs in phases. A player can choose to sell the tower that they've placed at a discount. When the player starts the game a number mobs spawn in intervals and when the round ends the player can then decide when to start the next round and mobs row more sturdy as each round passes by, the player must survive as much as possible to earn more points.
 
-The player can create custom maps using currency earned through playing or use custom maps made by other players.
+The player can create, delete custom maps using currency earned through playing or use custom maps made by other players.
+The player has access to a profile page where they can edit their details.
 
 Rules of tower placement:
-  * Towers can only be placed on areas with no tile placed.
+  * Towers cant block a path for start and end.
+
+Rules of start and end placement:
+  * They can only be placed before the start of a game.
+  * They cant be adjusted at all when the game starts.
+  * Start and end must always be reachable.
+
+Rules of tile placement:
+  * Cannot cover the whole board must at least have room for towers.
 
 Game goal:
   * Survive as long as possible
