@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/77173456/123756497-d61c1200-d871-11eb-861c-49c1d29fe640.png)
+![image](https://user-images.githubusercontent.com/77173456/123763730-f0a5b980-d878-11eb-84a0-867375889af9.png)
 
 ### users
 |column name    | data type          | constraints  |
@@ -6,6 +6,7 @@
 | id    | int | primary key, auto increment|
 | username     | varchar(20)    |   not null |
 | hashedPassword | varbinary   |    not null |
+| currency | bigint    | default 0 |
 |email | varchar(320) | not null, unique|
 |profileImage| varchar(256)| |
 |createdAt| datetime| now(), not null|
