@@ -17,3 +17,17 @@
 2. Bottom component contains details of player.
 3. The boxes are peaceable tiles on the map.
 4. Players can save or delete this map.
+
+### Home page
+![image](https://user-images.githubusercontent.com/77173456/123769667-62343680-d87e-11eb-80e3-9a15ed0eb482.png)
+
+Not logged in
+1. Main Component players can log in or sign up.
+2. Right Component players can check out the leaderboards.
+
+Logged in
+1. Players can view their profile details in the main component.
+2. Players can edit their profile details in the main component.
+3. Players can start the game and it'll lead them to the game start page.
+4. Players can click on map and itll bring them to the maps page.
+
