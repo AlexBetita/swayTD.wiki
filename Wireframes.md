@@ -1,4 +1,4 @@
-### Game Start page
+### Game page
 ![image](https://user-images.githubusercontent.com/77173456/123760868-1a111600-d876-11eb-831e-92487dac8d05.png)
 
 1. The yellow filled in border in the playing board represents mobs starting area and the red filled in border represents the mobs goal.
@@ -10,7 +10,7 @@
 7. The yellow and red circle are the buttons to allow the player to place starting and end position for the mobs.
 
 
-### Map editor
+### Map Creator
 ![image](https://user-images.githubusercontent.com/77173456/123767661-7ecf6f00-d87c-11eb-87e2-71124b6fdfe3.png)
 
 1. The board contains placed tiles by the player.
