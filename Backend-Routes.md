@@ -9,7 +9,7 @@
 
 * GET  `/api/users/`
 * GET  `/api/users/id`
-* POST `/api/users/id/edit`
+* PUT `/api/users/id/edit`
 
 ### maps
 
@@ -18,11 +18,12 @@
 * GET  `/api/maps/:name`
 * POST `/api/maps/`
 * DELETE `/api/maps/:id
+* PUT `/api/maps/:id`
 
 ### scores
 
 * GET  `/api/scores/`
 * GET  `/api/scores/:id`
 * POST `/api/scores/`
-* UPDATE `/api/scores/:id`
+* PUT `/api/scores/:id`
 
