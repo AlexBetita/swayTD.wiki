@@ -44,9 +44,14 @@ as well as search for more maps, it has infinity scroll built in so users can ju
 
 ### Front End Overview
 
-SwayTD is mostly built on the frontend using Javascripts `canvas` element. It maximizes the use of CSS, HTML5, JavaScript for a dynamic and smooth experience. Only external library used for design is Tippy.js react for that nice tooltip popup.
+SwayTD is mostly built on the frontend using Javascripts `canvas` element. It maximizes the use of CSS, HTML5, JavaScript, and OOP for a dynamic and smooth experience. Only external library used for design is Tippy.js react for that nice tooltip popup.
 
 ### Frontend Technologies Used:
 
 #### React
+
+SwayTD is react application, it makes extensive use and heavily relies on React core libraries. Without the React ecosystem, SwayTD would be a difficult task to create.
+
+#### Redux
+
 
